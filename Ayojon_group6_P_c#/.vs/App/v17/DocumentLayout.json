@@ -1,0 +1,455 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\cusdet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\cusdet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\cusdet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\cusdet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\addash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\addash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|f:\\vlume d\\hbe inshallah\\ayojon_group6_p_c#\\app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\addash.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\addash.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|f:\\vlume d\\hbe inshallah\\ayojon_group6_p_c#\\app\\custreg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\custreg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\custreg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\custreg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\admin.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\admin.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\managedet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\managedet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\managerlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\managerlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\detailsofevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\detailsofevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\eventbookingdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\eventbookingdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\eventbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\eventbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\custlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\custlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\addash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\addash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\eventbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\eventbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\managedet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\managedet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\managerlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\managerlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\detailsofevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\detailsofevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\eventbookingdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\eventbookingdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\custlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\custlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\app\\cusdet.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E882D7-0D54-4343-B212-C9520CA0CE0A}|App\\App.csproj|solutionrelative:app\\cusdet.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\Program.cs",
+              "RelativeDocumentMoniker": "App\\Program.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\Program.cs",
+              "RelativeToolTip": "App\\Program.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAlwBIAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T11:40:41.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustReg.cs",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\CustReg.cs",
+              "RelativeDocumentMoniker": "App\\CustReg.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\CustReg.cs",
+              "RelativeToolTip": "App\\CustReg.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-11T18:23:39.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.config",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\App.config",
+              "RelativeDocumentMoniker": "App\\App.config",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\App.config",
+              "RelativeToolTip": "App\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-09-30T18:51:13.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdDash.cs [Design]",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\AdDash.cs",
+              "RelativeDocumentMoniker": "App\\AdDash.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\AdDash.cs [Design]",
+              "RelativeToolTip": "App\\AdDash.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-11T16:31:52.454Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cusdet.cs",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\Cusdet.cs",
+              "RelativeDocumentMoniker": "App\\Cusdet.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\Cusdet.cs*",
+              "RelativeToolTip": "App\\Cusdet.cs*",
+              "ViewState": "AQIAABYAAAAAAAAAAAAQwCYAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-12T16:50:03.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\Form1.cs",
+              "RelativeDocumentMoniker": "App\\Form1.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\Form1.cs",
+              "RelativeToolTip": "App\\Form1.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAjwCcAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-11T15:37:00.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\Form1.cs",
+              "RelativeDocumentMoniker": "App\\Form1.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\Form1.cs [Design]",
+              "RelativeToolTip": "App\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-11T15:01:55.233Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cusdet.cs [Design]",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\Cusdet.cs",
+              "RelativeDocumentMoniker": "App\\Cusdet.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\Cusdet.cs [Design]*",
+              "RelativeToolTip": "App\\Cusdet.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-12T12:17:30.669Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdDash.Designer.cs",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\AdDash.Designer.cs",
+              "RelativeDocumentMoniker": "App\\AdDash.Designer.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\AdDash.Designer.cs",
+              "RelativeToolTip": "App\\AdDash.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-30T18:50:33.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Admin.cs [Design]",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\Admin.cs",
+              "RelativeDocumentMoniker": "App\\Admin.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\Admin.cs [Design]",
+              "RelativeToolTip": "App\\Admin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-11T15:26:34.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustReg.cs [Design]",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\CustReg.cs",
+              "RelativeDocumentMoniker": "App\\CustReg.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\CustReg.cs [Design]",
+              "RelativeToolTip": "App\\CustReg.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-11T16:40:32.312Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\Admin.cs",
+              "RelativeDocumentMoniker": "App\\Admin.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\Admin.cs",
+              "RelativeToolTip": "App\\Admin.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAQwCsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-11T15:56:38.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Admin.resx",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\Admin.resx",
+              "RelativeDocumentMoniker": "App\\Admin.resx",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\Admin.resx",
+              "RelativeToolTip": "App\\Admin.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2024-09-30T18:51:03.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DetailsofEvent.cs [Design]",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\DetailsofEvent.cs",
+              "RelativeDocumentMoniker": "App\\DetailsofEvent.cs",
+              "ToolTip": "D:\\Hbe inshallah\\App\\App\\DetailsofEvent.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-15T16:16:20.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ManagerLogin.cs [Design]",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\ManagerLogin.cs",
+              "RelativeDocumentMoniker": "App\\ManagerLogin.cs",
+              "ToolTip": "D:\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\ManagerLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-12T12:23:31.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EventBookingDetails.cs [Design]",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\EventBookingDetails.cs",
+              "RelativeDocumentMoniker": "App\\EventBookingDetails.cs",
+              "ToolTip": "D:\\Hbe inshallah\\App\\App\\EventBookingDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-12T20:30:31.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ManageDet.cs [Design]",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\ManageDet.cs",
+              "RelativeDocumentMoniker": "App\\ManageDet.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\ManageDet.cs [Design]",
+              "RelativeToolTip": "App\\ManageDet.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-12T12:32:56.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EventBooking.cs [Design]",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\EventBooking.cs",
+              "RelativeDocumentMoniker": "App\\EventBooking.cs",
+              "ToolTip": "D:\\Hbe inshallah\\App\\App\\EventBooking.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-11T20:17:11.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CustLog.cs [Design]",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\CustLog.cs",
+              "RelativeDocumentMoniker": "App\\CustLog.cs",
+              "ToolTip": "D:\\Hbe inshallah\\App\\App\\CustLog.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-11T16:15:08.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AdDash.cs",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\AdDash.cs",
+              "RelativeDocumentMoniker": "App\\AdDash.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\AdDash.cs",
+              "RelativeToolTip": "App\\AdDash.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAnwC4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-12T12:21:01.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ManageDet.cs",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\ManageDet.cs",
+              "RelativeDocumentMoniker": "App\\ManageDet.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\ManageDet.cs",
+              "RelativeToolTip": "App\\ManageDet.cs",
+              "ViewState": "AQIAAF4AAAAAAAAAAAAnwHcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-14T17:18:41.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ManagerLogin.cs",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\ManagerLogin.cs",
+              "RelativeDocumentMoniker": "App\\ManagerLogin.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\ManagerLogin.cs",
+              "RelativeToolTip": "App\\ManagerLogin.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAArwEQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-15T16:07:07.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EventBooking.cs",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\EventBooking.cs",
+              "RelativeDocumentMoniker": "App\\EventBooking.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\EventBooking.cs",
+              "RelativeToolTip": "App\\EventBooking.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAvwDoAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-12T20:42:40.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DetailsofEvent.cs",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\DetailsofEvent.cs",
+              "RelativeDocumentMoniker": "App\\DetailsofEvent.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\DetailsofEvent.cs",
+              "RelativeToolTip": "App\\DetailsofEvent.cs",
+              "ViewState": "AQIAACAAAAAAAAAAAAAvwDgAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-15T16:35:43.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EventBookingDetails.cs",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\EventBookingDetails.cs",
+              "RelativeDocumentMoniker": "App\\EventBookingDetails.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\EventBookingDetails.cs",
+              "RelativeToolTip": "App\\EventBookingDetails.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAQwDUAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-12T20:35:16.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CustLog.cs",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\CustLog.cs",
+              "RelativeDocumentMoniker": "App\\CustLog.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\CustLog.cs",
+              "RelativeToolTip": "App\\CustLog.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACQAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-11T16:25:18.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Cusdet.Designer.cs",
+              "DocumentMoniker": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\Cusdet.Designer.cs",
+              "RelativeDocumentMoniker": "App\\Cusdet.Designer.cs",
+              "ToolTip": "F:\\Vlume D\\Hbe inshallah\\Ayojon_group6_P_c#\\App\\Cusdet.Designer.cs*",
+              "RelativeToolTip": "App\\Cusdet.Designer.cs*",
+              "ViewState": "AQIAADcAAAAAAAAAAAAvwE8AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-12T17:11:25.2Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
